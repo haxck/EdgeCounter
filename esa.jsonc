@@ -1,0 +1,5 @@
+{
+  "name": "EdgeCounter",
+  "entry": "index.js",
+  "dev": { "port": 18081 }
+}
